@@ -9,6 +9,7 @@ An awesome list of information to help developers writing better, kinder, more h
 * [Humanizing Your Documentation](https://speakerdeck.com/carolstran/humanizing-your-documentation-lighting-talk)
 * [Prose for Programmers](https://github.com/joshuacc/prose-for-programmers)
 * [Google Developer Documentation Style Guide](https://developers.google.com/style/)
+* [Dutch Style Guide](https://github.com/lboshuizen/dutch-style-guide) - 37 practical rules for clear Dutch writing. Includes Claude Code plugin and Fabric pattern.
 * [The Best API Documentation](https://bradfults.com/the-best-api-documentation-b9e46400379a)
 * [Writing great documentation](https://medium.com/@episod/writing-great-documentation-44d90367115a)
 * [The Four Layers to Great Documentation](https://dev.to/ojkelly/the-four-layers-to-great-documentation-dj7)
