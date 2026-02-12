@@ -34,6 +34,7 @@ An awesome list of information to help developers writing better, kinder, more h
 * [7 Pieces of Information to Include in Technical Blog Posts](https://www.stephaniemorillo.co/post/7-pieces-of-information-to-include-in-technical-blog-posts)
 * [Notes on Technical Writing](https://mkaz.blog/misc/notes-on-technical-writing/)
 * [Enable Learning in Technical Writing](https://mkaz.blog/misc/enable-learning-in-technical-writing/)
+* [Awesome Code Docs](https://github.com/johnxie/awesome-code-docs)
 
 
 ## Perspectives
