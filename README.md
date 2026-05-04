@@ -57,6 +57,7 @@ An awesome list of information to help developers writing better, kinder, more h
 
 ## Documentation Tools
 
+* [BeLikeNative Grammar Hook](https://github.com/theluckystrike/bln-git-grammar-hook) - Pre-commit hook that checks grammar, spelling, and style in commit messages and documentation with 77 local rules.
 * [Gitbook](https://www.gitbook.com/)
 * [mdBook](https://rust-lang-nursery.github.io/mdBook/)
 * [retext-assuming](https://github.com/davidhund/retext-assuming)
