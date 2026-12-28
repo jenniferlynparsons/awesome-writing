@@ -65,6 +65,7 @@ An awesome list of information to help developers writing better, kinder, more h
 * [um - Command line utility for custom man-pages](https://github.com/sinclairtarget/um)
 * [DocToc - markdown TOC generation](https://github.com/thlorenz/doctoc)
 * [Docusaurus](https://docusaurus.io/)
+- [AI Chat Exporter](https://neocortexai.in/ai-chat-exporter) - Privacy-first Chrome extension to export ChatGPT, Claude, Gemini, DeepSeek, and Perplexity research & writing sessions to clean Markdown, PDF, or JSON locally.
 
 ### JavaScript/React
 
